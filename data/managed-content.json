@@ -1,0 +1,22 @@
+{
+  "title": "Q1 Product Update",
+  "subtitle": "Managed content to PPT demo",
+  "sections": [
+    {
+      "heading": "Highlights",
+      "points": [
+        "Revenue grew 22% year-over-year",
+        "Customer retention improved to 94%",
+        "New mobile app launched in 4 regions"
+      ]
+    },
+    {
+      "heading": "Next Quarter Priorities",
+      "points": [
+        "Improve onboarding completion rate",
+        "Ship analytics dashboard v2",
+        "Expand partner integrations"
+      ]
+    }
+  ]
+}
